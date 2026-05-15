@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+node_modules/
+dist/
+.vite/
+*.db
+uploads/
+task_images/
+.DS_Store
+Thumbs.db

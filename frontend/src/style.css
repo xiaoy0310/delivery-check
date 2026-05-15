@@ -1,0 +1,182 @@
+/* === 发货单智能比对系统 — Global Styles === */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --primary: #1f6392;
+  --primary-dark: #0e4a70;
+  --success: #2c6e3c;
+  --success-dark: #1f562d;
+  --warning: #f59e0b;
+  --warning-dark: #d97706;
+  --info: #3b82f6;
+  --info-dark: #2563eb;
+  --danger: #dc2626;
+  --bg: #f0f2f8;
+  --card-bg: #ffffff;
+  --text: #1e293b;
+  --text-secondary: #5b6e8c;
+  --text-muted: #94a3b8;
+  --border: #e2e8f0;
+  --border-light: #eef2f6;
+  --diff-bg: #fff4e6;
+  --diff-text: #b45b0b;
+  --diff-border: #f59e0b;
+  --shadow: 0 8px 20px rgba(0,0,0,0.02), 0 2px 6px rgba(0,0,0,0.05);
+  --shadow-lg: 0 8px 20px rgba(0,0,0,0.05);
+  --radius: 28px;
+  --radius-sm: 20px;
+  --radius-pill: 40px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#app {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  text-align: left;
+  border: none;
+  min-height: 100vh;
+}
+
+/* === Element Plus Overrides === */
+
+/* Cards */
+.el-card {
+  border-radius: var(--radius) !important;
+  border: 1px solid var(--border-light) !important;
+  box-shadow: var(--shadow) !important;
+}
+
+/* Buttons */
+.el-button--primary {
+  background: var(--primary) !important;
+  border-color: var(--primary) !important;
+  border-radius: var(--radius-pill) !important;
+  font-weight: 600 !important;
+}
+.el-button--primary:hover {
+  background: var(--primary-dark) !important;
+  border-color: var(--primary-dark) !important;
+}
+.el-button--success {
+  background: var(--success) !important;
+  border-color: var(--success) !important;
+  border-radius: var(--radius-pill) !important;
+  font-weight: 600 !important;
+}
+.el-button--success:hover {
+  background: var(--success-dark) !important;
+  border-color: var(--success-dark) !important;
+}
+.el-button--warning {
+  background: var(--warning) !important;
+  border-color: var(--warning) !important;
+  border-radius: var(--radius-pill) !important;
+  font-weight: 600 !important;
+}
+.el-button--warning:hover {
+  background: var(--warning-dark) !important;
+  border-color: var(--warning-dark) !important;
+}
+.el-button--info {
+  background: var(--info) !important;
+  border-color: var(--info) !important;
+  border-radius: var(--radius-pill) !important;
+  font-weight: 600 !important;
+}
+.el-button--info:hover {
+  background: var(--info-dark) !important;
+  border-color: var(--info-dark) !important;
+}
+.el-button--default {
+  border-radius: var(--radius-pill) !important;
+  font-weight: 600 !important;
+}
+.el-button.is-text {
+  border-radius: 8px !important;
+}
+
+/* Table */
+.el-table {
+  font-size: 0.85rem !important;
+  --el-table-border-color: #ecf3f9 !important;
+}
+.el-table th.el-table__cell {
+  background: #f8fafd !important;
+  color: #1e3a5f !important;
+  font-weight: 600 !important;
+}
+.el-table td.el-table__cell {
+  border-bottom: 1px solid #ecf3f9 !important;
+}
+.el-table .diff-row {
+  background-color: var(--diff-bg) !important;
+}
+.el-table .diff-row td.el-table__cell {
+  background-color: var(--diff-bg) !important;
+  color: var(--diff-text) !important;
+  font-weight: 500 !important;
+}
+
+/* Tabs */
+.el-tabs__item {
+  font-weight: 600 !important;
+  color: var(--text-secondary) !important;
+}
+.el-tabs__item.is-active {
+  color: var(--primary) !important;
+}
+.el-tabs__active-bar {
+  background-color: var(--primary) !important;
+}
+
+/* Tags */
+.el-tag {
+  border-radius: 20px !important;
+  font-weight: 500 !important;
+}
+
+/* Progress */
+.el-progress-bar__outer {
+  border-radius: 20px !important;
+}
+.el-progress-bar__inner {
+  border-radius: 20px !important;
+}
+
+/* Input */
+.el-input__wrapper {
+  border-radius: 12px !important;
+}
+.el-select .el-input__wrapper {
+  border-radius: 12px !important;
+}
+
+/* Dialog */
+.el-dialog {
+  border-radius: var(--radius) !important;
+}
+
+/* Pagination */
+.el-pagination {
+  --el-pagination-button-bg-color: white !important;
+}
+
+/* Header */
+.el-header {
+  height: auto !important;
+}
